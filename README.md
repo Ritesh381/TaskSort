@@ -22,21 +22,6 @@ Organize your tasks based on urgency and priority:
 - **🌸 Eliminate** - Low Priority, Not Urgent  
   Tasks to reconsider or eliminate
 
-### 🖥️ Menu Bar First
-
-- Lives in your macOS menu bar for quick access
-- No Dock icon - stays out of your way
-- Click to view all tasks across quadrants
-- Add tasks directly from the menu bar dropdown
-- Auto-closes when clicking outside (like native macOS menus)
-
-### 📱 Full Application Window
-
-- Detailed view with sidebar navigation
-- Separate sections for each quadrant
-- Completed tasks management
-- Clean, color-coded interface matching your sticky notes
-
 ### ⚡ Task Management
 
 - ✅ **Add tasks** to any quadrant from menu bar or main app
@@ -103,11 +88,6 @@ Organize your tasks based on urgency and priority:
 5. **View completed tasks** from the sidebar
 6. **Restore or permanently delete** completed tasks
 
-### Keyboard Shortcuts
-
-- **Enter** - Save when editing a task
-- **Escape** - Cancel editing
-
 ## 🏗️ Technical Details
 
 ### Built With
@@ -128,23 +108,6 @@ TaskSort/
 ├── MainAppView.swift      # Main application window UI
 └── ContentView.swift      # Placeholder view
 ```
-
-### Key Components
-
-- **AppDelegate** - Manages menu bar status item and popover
-- **TaskManager** - Singleton managing all task operations with automatic persistence
-- **Eisenhower Matrix** - Four quadrants based on Priority × Urgency
-- **Data Persistence** - JSON encoding/decoding with UserDefaults
-
-## 🎨 Design Philosophy
-
-TaskSort mirrors the simplicity of sticky notes with digital enhancements:
-
-- **Color-coded quadrants** match physical sticky note colors
-- **Menu bar first** for zero friction access
-- **No cloud complexity** - local-only data storage
-- **Clean interface** focused on task content, not bells and whistles
-- **Quick interactions** - add, edit, complete tasks in seconds
 
 ## 🗺️ Roadmap
 
@@ -170,20 +133,8 @@ Contributions are welcome! Feel free to:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- **Eisenhower Matrix** concept by Dwight D. Eisenhower
-- Inspired by physical sticky note task management systems
-- Built with ❤️ using SwiftUI and macOS native frameworks
-
 ## 📧 Contact
 
 Have questions or feedback? Open an issue on GitHub!
 
 ---
-
-**Made with 🎯 for productive task management**
